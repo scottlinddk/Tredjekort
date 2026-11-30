@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-11-24T15:27:30.959Z",
+  "updatedAt": "2026-11-30T16:27:55.625Z",
   "entries": [
+    {
+      "runId": "2026-11-30T16-26-17Z",
+      "fetchedAt": "2026-11-30T16:27:55.625Z",
+      "pages": [
+        {
+          "pageId": "dokumenter",
+          "label": "Dokumenter",
+          "url": "https://www.vejdirektoratet.dk/projekt/3-limfjordsforbindelse/dokumenter",
+          "priority": "normal",
+          "status": "changed",
+          "addedParagraphs": [
+            "Vurdering af område til erstatningsstrandeng og fersk eng – november 2026"
+          ],
+          "removedParagraphs": [],
+          "changedParagraphs": [],
+          "dateChanges": [],
+          "addedPdfs": [
+            {
+              "url": "https://api.vejdirektoratet.dk/sites/default/files/2026-11/Vurdering%20af%20omr%C3%A5de%20til%20erstatningsstrandeng%20og%20fersk%20eng%20%E2%80%93%20november%202026.pdf",
+              "text": "Vurdering af område til erstatningsstrandeng og fersk eng – november 2026",
+              "section": "Bygherrevurderinger"
+            }
+          ],
+          "removedPdfs": [],
+          "noiseHits": []
+        }
+      ]
+    },
     {
       "runId": "2026-11-24T15-26-09Z",
       "fetchedAt": "2026-11-24T15:27:30.959Z",
