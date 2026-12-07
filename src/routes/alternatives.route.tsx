@@ -1,6 +1,7 @@
 import { useState, type CSSProperties } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { useI18n } from '../shared/i18n/I18nContext'
+import { BridgeDraftEvidence } from '../features/alternatives/components/BridgeDraftEvidence'
 import { CrossingProfile } from '../features/alternatives/components/CrossingProfile'
 import { CostComparison } from '../features/alternatives/components/CostComparison'
 import {
@@ -94,6 +95,7 @@ export function AlternativesRoute() {
             </p>
           </div>
         </div>
+        <BridgeDraftEvidence />
         <CostComparison selected={selected} onSelect={setSelected} />
         <details className="alternatives-details">
           <summary>{t('alternatives.tunnelSavings.title', { value: formatBn(immersedTunnelSavings.totalBn, language) })}</summary>

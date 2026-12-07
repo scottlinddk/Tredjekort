@@ -61,3 +61,18 @@ test('alternative geometry is schematic, sourced and keeps the alignment west of
   // The land section and the tunnel section share their hand-over vertex.
   assert.deepEqual(byId['west-of-deposit-land'].geometry.coordinates.at(-1), byId['west-of-deposit-tunnel'].geometry.coordinates[0])
 })
+
+test('draft bridge dimensions retain their separate source, alignment and navigation conditions', async () => {
+  const draft = await read('../src/data/sonderdyb-bridge-working-draft-2026-11-13.json')
+  assert.equal(draft.status, 'working-draft-not-consolidated')
+  assert.equal(draft.sourceDate, '2026-11-13')
+  assert.equal(draft.alignment, 'around-molholm-deposit')
+  assert.match(draft.sourceUrl, /^https:\/\/www\.ft\.dk\/.+\/3231928\.pdf$/)
+  assert.notEqual(draft.sourceUrl, consolidation.sourceUrl)
+  assert.equal(draft.noiseSourcePage, 35)
+  assert.deepEqual(draft.bridges, [
+    { id: 'high-bridge', sourcePage: 24, lengthKm: 1.41, navigationWidthM: 180, navigationClearanceM: 30 },
+    { id: 'bascule-bridge', sourcePage: 27, lengthKm: 1.30, navigationWidthM: 45, navigationClearanceM: 10, clearanceWhenClosed: true },
+  ])
+  assert.ok(draft.bridges.every((bridge) => consolidation.crossingAlternatives.some(({ id }) => id === bridge.id)))
+})

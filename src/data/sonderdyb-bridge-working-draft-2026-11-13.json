@@ -1,0 +1,25 @@
+{
+  "publisher": "Vejdirektoratet",
+  "status": "working-draft-not-consolidated",
+  "sourceDate": "2026-11-13",
+  "sourceUrl": "https://www.ft.dk/samling/20261/almdel/tru/spm/28/svar/2258117/3231928.pdf",
+  "alignment": "around-molholm-deposit",
+  "bridges": [
+    {
+      "id": "high-bridge",
+      "sourcePage": 24,
+      "lengthKm": 1.41,
+      "navigationWidthM": 180,
+      "navigationClearanceM": 30
+    },
+    {
+      "id": "bascule-bridge",
+      "sourcePage": 27,
+      "lengthKm": 1.3,
+      "navigationWidthM": 45,
+      "navigationClearanceM": 10,
+      "clearanceWhenClosed": true
+    }
+  ],
+  "noiseSourcePage": 35
+}
