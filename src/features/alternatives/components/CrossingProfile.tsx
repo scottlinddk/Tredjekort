@@ -4,9 +4,8 @@ import { CROSSING_STYLE } from '../constants/alternatives'
 import type { CrossingAlternativeId } from '../types/alternatives.types'
 
 // Schematic longitudinal section across Sønderdyb, Mølholm (south) on the left and
-// Egholm on the right. Not to scale and vertically exaggerated: the presentation gives
-// no lengths, depths or clearances for the alternatives. The only published dimension
-// used is the shipping channel's depth of about 10 m (project page).
+// Egholm on the right. Not to scale and vertically exaggerated. Draft bridge
+// dimensions are reported separately and do not determine the SVG geometry.
 const GROUND_SOUTH = 'M0 110 L172 110 L172 280 L0 280 Z'
 const GROUND_NORTH = 'M556 112 L720 112 L720 280 L556 280 Z'
 const SEABED = 'M172 122 L204 150 L300 156 L320 200 L420 200 L440 156 L530 150 L556 122'
@@ -61,7 +60,7 @@ export function CrossingProfile({ alternative }: { alternative: CrossingAlternat
         <path d={GROUND_NORTH} className="profile-soil" />
         <path d={WATER} className="profile-water" />
         <path d={SEABED} className="profile-seabed" />
-        {/* Shipping channel, about 10 m deep (the one published dimension). */}
+        {/* Shipping channel, about 10 m deep. */}
         <path d="M320 200 L420 200" className="profile-channel" />
         <text x="370" y="194" textAnchor="middle" className="profile-label profile-label--small">{t('alternatives.profile.channel')}</text>
 
@@ -82,7 +81,7 @@ export function CrossingProfile({ alternative }: { alternative: CrossingAlternat
           <Piers xs={[130, 190, 250, 300, 440, 490, 550, 610]} deckY={(x) => x < 300 ? 110 - (x - 40) * 0.29 : x > 440 ? 34 + (x - 440) * 0.3 : 34} />
           <Ship mastTop={56} />
           <path d="M370 38 V56" className="profile-clearance" />
-          <text x="378" y="50" className="profile-label profile-label--small">{t('alternatives.profile.clearanceUnknown')}</text>
+          <text x="378" y="50" className="profile-label profile-label--small">{t('alternatives.profile.clearance')}</text>
           <text x="360" y="258" textAnchor="middle" className="profile-label">{t('alternatives.profile.note.high-bridge')}</text>
         </>}
         {alternative === 'bascule-bridge' && <>
