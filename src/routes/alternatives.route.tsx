@@ -102,7 +102,18 @@ export function AlternativesRoute() {
           <p>{t('alternatives.tunnelSavings.intro')}</p>
           <ul>
             {immersedTunnelSavings.items.map((item) => (
-              <li key={item.id}><span>{item.label[language]}</span><strong>−{formatMio(item.mio, language)} {t('alternatives.mio')}</strong></li>
+              <li key={item.id}>
+                <div>
+                  <span>{item.label[language]}</span>
+                  {item.note && (
+                    <p className="layer-toggle__note">
+                      {item.note.text[language]}{' '}
+                      <a href={item.note.sourceUrl} target="_blank" rel="noreferrer">{item.note.sourceLabel[language]} ↗</a>
+                    </p>
+                  )}
+                </div>
+                <strong>−{formatMio(item.mio, language)} {t('alternatives.mio')}</strong>
+              </li>
             ))}
           </ul>
           <a href={pdf(immersedTunnelSavings.sourcePage)} target="_blank" rel="noreferrer">{t('alternatives.sourcePage', { page: immersedTunnelSavings.sourcePage })} ↗</a>

@@ -43,7 +43,25 @@
       { "id": "narrower-tunnel", "mio": 220, "label": { "da": "Smallere tunnel og lavbro", "en": "Narrower tunnel and low bridge" } },
       { "id": "no-hard-shoulder", "mio": 300, "label": { "da": "Motorvej uden nødspor, med nødlommer", "en": "Motorway without hard shoulder, with emergency bays" } },
       { "id": "fewer-foundations", "mio": 100, "label": { "da": "Færre fundamenter for lavbro ved Nørredybet, mindre frihøjde under broen", "en": "Fewer low-bridge foundations at Nørredyb, less clearance under the bridge" } },
-      { "id": "teglvaerksvej", "mio": 100, "label": { "da": "Afbrydelse af Teglværksvej", "en": "Closing Teglværksvej" } },
+      {
+        "id": "teglvaerksvej",
+        "mio": 100,
+        "label": {
+          "da": "Afbrydelse af Teglværksvej",
+          "en": "Closing Teglværksvej"
+        },
+        "note": {
+          "text": {
+            "da": "Mulig besparelse, ikke en vedtaget lukning. Kommissionen bad Vejdirektoratet undersøge behovet for en vejbro og muligheden for en stiundergang samt sikre tilstrækkelig vejadgang.",
+            "en": "Potential saving, not an approved closure. The commission asked the Danish Road Directorate to assess the need for a road overpass, explore a path underpass and ensure adequate road access."
+          },
+          "sourceLabel": {
+            "da": "Besigtigelsesprotokol, s. 12",
+            "en": "Inspection minutes, p. 12"
+          },
+          "sourceUrl": "https://kommissarius.dk/wp-content/uploads/2026/09/M-69-Detailbesigtigelsesforretningen-den-19.08.2026-21.-haefte.pdf#page=12"
+        }
+      },
       { "id": "dall-mollevej", "mio": 50, "label": { "da": "Afbrydelse af Dall Møllevej", "en": "Closing Dall Møllevej" } },
       { "id": "client-materials", "mio": 100, "label": { "da": "Bygherreleverance af råstoffer/dæmningsfyld nord for fjorden", "en": "Client-supplied raw materials/embankment fill north of the fjord" } },
       { "id": "lower-motorway-north", "mio": 60, "label": { "da": "Sænkning af motorvej nord for Limfjorden", "en": "Lowering the motorway north of the Limfjord" } }

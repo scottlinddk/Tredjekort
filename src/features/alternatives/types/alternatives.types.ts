@@ -54,7 +54,12 @@ export interface Consolidation {
   immersedTunnelSavings: {
     sourcePage: number
     totalBn: number
-    items: { id: string; mio: number; label: LocalizedText }[]
+    items: {
+      id: string
+      mio: number
+      label: LocalizedText
+      note?: { text: LocalizedText; sourceLabel: LocalizedText; sourceUrl: string }
+    }[]
   }
   alignmentAlternative: {
     id: string
