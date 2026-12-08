@@ -25,6 +25,21 @@ test('savings with the immersed tunnel total the published 0.9 bn', () => {
   assert.equal(consolidation.immersedTunnelSavings.totalBn, 0.9)
 })
 
+test('Teglværksvej savings retain the estimate and link the bilingual caveat to the inspection protocol', async () => {
+  const item = consolidation.immersedTunnelSavings.items.find(({ id }) => id === 'teglvaerksvej')
+  const project = await read('../src/data/project-information.json')
+  const entry = project.updates.find(({ id }) => id === 'north-inspection')
+  assert.equal(item.mio, 100)
+  assert.match(item.note.text.da, /ikke en vedtaget lukning/)
+  assert.match(item.note.text.en, /not an approved closure/)
+  assert.ok(item.note.sourceLabel.da && item.note.sourceLabel.en)
+  const protocol = new URL(item.note.sourceUrl)
+  assert.equal(protocol.hostname, 'kommissarius.dk')
+  assert.equal(protocol.hash, '#page=12')
+  assert.equal(entry.date, '2026-08-19')
+  assert.equal(entry.sourceUrl, item.note.sourceUrl)
+})
+
 test('crossing alternatives carry the published saving ranges and a single baseline', () => {
   const byId = Object.fromEntries(consolidation.crossingAlternatives.map((item) => [item.id, item]))
   assert.deepEqual(Object.keys(byId).sort(), ['bascule-bridge', 'cut-and-cover', 'high-bridge', 'immersed-tunnel'])
