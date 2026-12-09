@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-11-30T16:27:55.625Z",
+  "updatedAt": "2026-12-09T18:37:39.296Z",
   "entries": [
+    {
+      "runId": "2026-12-09T18-36-06Z",
+      "fetchedAt": "2026-12-09T18:37:39.296Z",
+      "pages": [
+        {
+          "pageId": "dokumenter",
+          "label": "Dokumenter",
+          "url": "https://www.vejdirektoratet.dk/projekt/3-limfjordsforbindelse/dokumenter",
+          "priority": "normal",
+          "status": "changed",
+          "addedParagraphs": [
+            "Bygherrevurdering af præcisering ift. køreveje og Vandgennemstrømning - december 2026"
+          ],
+          "removedParagraphs": [],
+          "changedParagraphs": [],
+          "dateChanges": [],
+          "addedPdfs": [
+            {
+              "url": "https://api.vejdirektoratet.dk/sites/default/files/2026-12/Bygherrevurdering%20af%20pr%C3%A6cisering%20ift.%20k%C3%B8reveje%20og%20Vandgennemstr%C3%B8mning%20-%20december%202026.pdf",
+              "text": "Bygherrevurdering af præcisering ift. køreveje og Vandgennemstrømning - december 2026",
+              "section": "Bygherrevurderinger"
+            }
+          ],
+          "removedPdfs": [],
+          "noiseHits": []
+        }
+      ]
+    },
     {
       "runId": "2026-11-30T16-26-17Z",
       "fetchedAt": "2026-11-30T16:27:55.625Z",
